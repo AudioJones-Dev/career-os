@@ -1,8 +1,8 @@
-run_id=48546240385
-run_number=101
+run_id=48782713066
+run_number=102
 commit=b3e379f25b3290780d04a8f9a3b17cc7ebb3be01
 ref=refs/heads/main
 registry=config/companies.json
 scan_outcome=success
 scan_exit_code=0
-generated_at=2026-12-10T12:30:51Z
+generated_at=2026-12-11T12:28:58Z
